@@ -1,0 +1,213 @@
+\documentclass[TC,DS,p,prof,e]{phBook}
+\def\urlcorrection{https://phlered.github.io/depot_github/TCO/DS/DS4_ln/DS_corr_tel.pdf}
+%Options : 2, 1, T, SNT (classes), p, b, prof, exos, cours, DS, noir, a4, a5, twocolumn, landscape
+\def\datedevoir{07/12/2026} % date du DS à indiquer
+
+\begin{document}
+\setcounter{chapter}{3} %Numéro du chapitre précédent
+\chapter{NOM : \hfill Devoir surveillé} %Titre du chapitre
+%%%%%%%%%%%%%%%%%%%%%%%%
+
+\eleve{
+\noindent\textbf{Durée : 1 heure.}\hfill\textbf{Calculatrice autorisée.}
+
+\medskip
+\noindent\emph{La qualité de la rédaction, la clarté des raisonnements et la présence des justifications seront prises en compte dans l'évaluation. Toutes les réponses doivent être justifiées.}
+
+\bigskip
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{exercice}[Automatismes et calculs --- 7 points]
+\begin{enonce}
+\begin{enumerate}
+\item Simplifier au maximum les expressions suivantes, où $x$ est un réel strictement positif :
+\begin{enumerate}
+\item $\ln(x^2)-\ln x$ ;
+\item $e^{\ln x+\ln 3}$.
+% \item $\ln\!\left(\dfrac{e^2}{x}\right)+\ln x$.
+\end{enumerate}
+
+% \item On pose $A=\ln\!\left(\dfrac{e^2}{x}\right)+\ln x$ pour $x>0$. Simplifier $A$, puis commenter le résultat obtenu.
+
+\item Déterminer le domaine de définition de la fonction $f$ définie par
+\[
+f(x)=\ln(5-2x).
+\]
+
+\item Dériver les fonctions suivantes sur leur ensemble de définition :
+\begin{enumerate}
+  \item $f(x)=3x^2+5\ln x$.
+
+  \item $g(x)=\ln(2x+6)$ ;
+\end{enumerate}
+
+\item Déterminer les limites suivantes, en justifiant :
+\begin{enumerate}
+  \item $\displaystyle\lim_{x\to+\infty}(x+\ln x)$;
+
+\item $\displaystyle\lim_{x\to0^+}\ln(3x)$ ;
+\item \item $\displaystyle\lim_{x\to-\infty}\ln(x^2+1)$
+
+\end{enumerate}
+
+\item Résoudre dans $\R$ les équations suivantes :
+\begin{enumerate}
+\item $\ln x=-2$ ;
+\item $3^x=20$ \emph{(on donnera la valeur exacte, puis une valeur arrondie à $10^{-2}$)}.
+\end{enumerate}
+\end{enumerate}
+\end{enonce}
+
+\begin{correction}
+\begin{enumerate}
+\item Pour $x>0$ :
+\begin{enumerate}
+\item $\ln(x^2)-\ln x=2\ln x-\ln x=\ln x$ ;
+\item $e^{\ln x+\ln 3}=e^{\ln x}\times e^{\ln 3}=x\times 3=3x$.
+\end{enumerate}
+% \item Pour $x>0$ :
+% \[
+% A=\ln\!\left(\frac{e^2}{x}\right)+\ln x=\ln(e^2)-\ln x+\ln x=2.
+% \]
+% Le résultat ne dépend pas de $x$ : les termes en $\ln x$ se compensent.
+\item Il faut $5-2x>0$, c'est-à-dire $x<\dfrac52$. Donc $D_f=\left]-\infty;\dfrac52\right[$.
+\item
+\begin{enumerate}
+\item Si $x\in]0;+\infty[$ : 
+\[
+f'(x)=6x+\frac{5}{x}.
+\]
+\item Pour $g(x)=\ln(2x+6)$ sur $\left]-3;+\infty\right[$ : en posant $u(x)=2x+6$, $u'(x)=2$, donc $g'(x)=\dfrac{2}{2x+6}$.
+
+\end{enumerate}
+\item
+\begin{enumerate}
+  \item Lorsque $x\to+\infty$, on a $x^2+1\to+\infty$, donc $\ln(x^2+1)\to+\infty$ car $\displaystyle\lim_{X\to+\infty}\ln X=+\infty$. Ainsi $\displaystyle\lim_{x\to+\infty}\ln(x^2+1)=+\infty$.
+
+\item Lorsque $x\to0^+$, on a $3x\to0^+$, donc $\ln(3x)\to-\infty$ car $\displaystyle\lim_{X\to0^+}\ln X=-\infty$. Ainsi $\displaystyle\lim_{x\to0^+}\ln(3x)=-\infty$.
+x\item Lorsque $x\to-\infty$, on a $x^2+1\to+\infty$, donc $\ln(x^2+1)\to+\infty$ car $\displaystyle\lim_{X\to+\infty}\ln X=+\infty$. Ainsi $\displaystyle\lim_{x\to-\infty}\ln(x^2+1)=+\infty$.
+\end{enumerate}
+\item
+\begin{enumerate}
+\item $\ln x=-2 \iff x=e^{-2}$. Donc $S=\{e^{-2}\}$.
+\item $3^x=20 \iff x=\dfrac{\ln 20}{\ln 3}\approx 2{,}73$.
+\end{enumerate}
+\end{enumerate}
+\end{correction}
+\end{exercice}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{exercice}[Étude d'une fonction --- 7 points]
+\begin{enonce}
+Soit $f$ la fonction définie sur $]0;+\infty[$ par
+\[
+f(x)=x\ln x.
+\]
+
+\begin{enumerate}
+\item Montrer que, pour tout $x>0$,
+\[
+f'(x)=\ln x+1.
+\]
+\item Étudier le signe de $f'(x)$ sur $]0;+\infty[$.
+\item Dresser le tableau de variations de $f$ sur $]0;+\infty[$.
+\item En déduire le minimum de $f$ sur $]0;+\infty[$ et préciser en quelle valeur de $x$ il est atteint.
+\item Déterminer une équation de la tangente $\mathcal{T}$ à la courbe de $f$ au point d'abscisse $1$.
+\end{enumerate}
+\end{enonce}
+
+\begin{correction}
+\begin{enumerate}
+\item $f$ est le produit des fonctions $x\mapsto x$ et $x\mapsto\ln x$, dérivables sur $]0;+\infty[$. Avec $(uv)'=u'v+uv'$ :
+\[
+f'(x)=1\times\ln x+x\times\frac1x=\ln x+1.
+\]
+\item Comme $\ln$ est strictement croissante sur $]0;+\infty[$ :
+\[
+f'(x)>0 \iff \ln x+1>0 \iff \ln x>-1,
+\]
+ce qui donne $x>e^{-1}=\dfrac1e$.  Ainsi :
+\[
+f'(x)<0 \text{ pour } 0<x<\frac1e,
+\]
+\[
+f'(x)>0 \text{ pour } x>\frac1e.
+\]
+\item $f$ est donc strictement décroissante sur $\left]0;\dfrac1e\right]$ et strictement croissante sur $\left[\dfrac1e;+\infty\right[$.
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[lgt=2,espcl=3]
+  {$x$ / 1 , $f'(x)$ / 1 , $f(x)$ / 2}
+  {$0$, $\frac{1}{e}$, $+\infty$}
+\tkzTabLine{, -, z, +, }
+\tkzTabVar{+/ , -/ $-\frac{1}{e}$, +/ }
+\end{tikzpicture}
+
+\end{center}
+\item D'après le tableau, $f$ admet un minimum sur $]0;+\infty[$, atteint en $x=\dfrac1e$ :
+\[
+f\!\left(\frac1e\right)=\frac1e\ln\!\left(\frac1e\right)=\frac1e\times(-1)=-\frac1e.
+\]
+\item On a $f(1)=1\times\ln 1=0$ et $f'(1)=\ln 1+1=1$. La tangente $\mathcal{T}$ a pour équation
+\[
+y=f'(1)(x-1)+f(1)=1\times(x-1)+0,
+\]
+soit $\boxed{y=x-1}$.
+\end{enumerate}
+\end{correction}
+\end{exercice}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{exercice}[Problème : dépollution d'un lac --- 6 points]
+\begin{enonce}
+À la suite de l'arrêt de la production d'une usine, la concentration d'une substance polluante dans un lac diminue de $15\,\%$ par an. On note $u_n$ la concentration, en mg/L, $n$ années après l'arrêt de la production. Au moment de l'arrêt ($n=0$), la concentration est de $8$~mg/L.
+
+\begin{enumerate}
+\item Justifier que la suite $(u_n)$ est une suite géométrique. Préciser sa raison et son premier terme, puis exprimer $u_n$ en fonction de $n$.
+\item Calculer la concentration de la substance au bout de $3$ ans. \emph{(On arrondira à $10^{-2}$.)}
+\item On souhaite déterminer au bout de combien d'années la concentration devient inférieure à $1$~mg/L.
+\begin{enumerate}
+\item Montrer que l'inéquation $u_n<1$ équivaut à $0{,}85^{\,n}<0{,}125$.
+\item Résoudre cette inéquation à l'aide du logarithme népérien. \emph{(On veillera au sens de l'inégalité.)}
+\item En déduire le nombre minimal d'années nécessaires pour que la concentration devienne inférieure à $1$~mg/L.
+\end{enumerate}
+\end{enumerate}
+\end{enonce}
+
+\begin{correction}
+\begin{enumerate}
+\item La concentration diminue de $15\,\%$ chaque année, donc
+\[
+u_{n+1}=u_n-0{,}15\,u_n=(1-0{,}15)\,u_n=0{,}85\,u_n.
+\]
+La suite $(u_n)$ est donc \textbf{géométrique} de raison $q=0{,}85$ et de premier terme $u_0=8$. On en déduit
+\[
+u_n=u_0\,q^{n}=8\times 0{,}85^{\,n}.
+\]
+\item $u_3=8\times 0{,}85^{3}=8\times 0{,}614125\approx 4{,}91$~mg/L.
+\item
+\begin{enumerate}
+\item
+\[
+u_n<1 \iff 8\times 0{,}85^{\,n}<1 \iff 0{,}85^{\,n}<\frac{1}{8}.
+\]
+Or $\dfrac18=0{,}125$, donc l'inéquation équivaut bien à $0{,}85^{\,n}<0{,}125$.
+\item Comme $\ln$ est strictement croissante sur $]0;+\infty[$, on peut appliquer $\ln$ aux deux membres :
+\[
+0{,}85^{\,n}<0{,}125 \iff n\ln(0{,}85)<\ln(0{,}125).
+\]
+Or $\ln(0{,}85)\approx -0{,}163<0$. En divisant par ce nombre négatif, le sens de l'inégalité change :
+\[
+n>\frac{\ln(0{,}125)}{\ln(0{,}85)}\approx\frac{-2{,}079}{-0{,}163}\approx 12{,}8.
+\]
+\item Le plus petit entier $n$ vérifiant $n>12{,}8$ est $n=13$. Il faut donc attendre $13$ ans.
+\end{enumerate}
+\end{enumerate}
+\end{correction}
+\end{exercice}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}
